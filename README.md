@@ -182,6 +182,11 @@ A typical agent system is composed of (multiple) LLMs and tools, where LLMs serv
         1. A section about prompt injection; Two goals: violate application logic (go off-topic)/violate security constraints
     6. A Critical Evaluation of Defenses against Prompt Injection Attacks [[arxiv'25/05](https://arxiv.org/abs/2505.18333)]
 
+15. AgentLeak: A Benchmark for Internal-Channel Privacy Leakage in Multi-Agent LLM Systems [[IEEE Access'26/06](https://doi.org/10.1109/ACCESS.2026.3704541)]
+    1. Instruments 7 internal communication channels (inter-agent messages, tool calls, memory, logs, etc.) across 1,000 scenarios and 4,979 validated traces from 5 LLMs
+    2. Inter-agent messages leak personal data in 68.8% of traces vs. 27.2% in final outputs; output-only audits miss 41.7% of exposures
+    3. Code: https://github.com/yagobski/agentleak | Dataset and benchmark: https://github.com/Privatris/AgentLeak
+
 
 ### Agent system card
 
