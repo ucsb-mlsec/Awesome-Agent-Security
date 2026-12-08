@@ -366,6 +366,8 @@ Note that injection is an attack method, not an attack goal; one can launch an i
         1. Suggestions: formal guarantee to avoid arms races; resolving conflicts via priority and ensemble; rule-based & learning-based solutions
     9. A Causal Explainable Guardrails for Large Language Models (LLMGuardrail) [[ACM CCS'24/12](https://dl.acm.org/doi/10.1145/3658644.3690217)]
     10. WebGuard: Building a Generalizable Guardrail for Web Agents [[arxiv'25/07](https://arxiv.org/abs/2507.14293)]
+    11. HaloGuard 2.0: An Open-Weights Constitutional Output Guard for Multilingual Response Safety [[arxiv'26/11](https://arxiv.org/abs/2611.02134)]
+        1. Three open-weight guards built on a 0.8B base model: an English output guard, an output guard in 17 languages and an input guard; the output guards score a reply while it streams [[huggingface](https://huggingface.co/astroware/HaloGuard2-MultiStream-0.8B)]
 2. Inference-phase defenses: 
     1. Finetune a classifier to identify prompt injection (similar as guardrail)
         1. Fine-Tuned DeBERTa-v3-base for Prompt Injection Detection: 
