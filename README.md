@@ -471,6 +471,10 @@ Note that injection is an attack method, not an attack goal; one can launch an i
         1. SHA-256 integrity baselines to detect tampered memory entries at read/write time
         2. Prompt injection and secret leakage detection in agent memory paths
         3. YAML-defined policy enforcement (block/warn/strip); sub-100µs latency, zero external dependencies
+    12. adk-ifc-guard: Zero-dependency deterministic Information-Flow Control (IFC) taint-tracking plugin for Google ADK [[github](https://github.com/Nikhilbharti284/adk-ifc-guard)] [[pypi](https://pypi.org/project/adk-ifc-guard/)]
+        1. SQLite WAL taint ledger with HMAC-SHA256 handoff tokens and bidirectional multi-hop delegation provenance
+        2. Least-privilege host-registered tool allowlists (`parent_grant ∩ child_grant`) and SHA-256 + HMAC-verified managed memory
+        3. Intercepts deceptive post-block completion claims in `after_model_callback`; 79 passing tests and offline `agentest-ai` traces
 3. **Identity and privilege management**
     1. Agent identity
         1. Motivation: Visibility to regulators, users (whether they’re interacting with agents or human), runtime monitoring, post-hoc analysis
