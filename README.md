@@ -534,6 +534,10 @@ Note that injection is an attack method, not an attack goal; one can launch an i
         1. SecGPT: An Execution Isolation Architecture for LLM-Based Systems (IsolateGPT) [[NDSS'25/02](https://arxiv.org/abs/2403.04960)]
             1. Design interfaces and permission control to Isolate the execution of GPT-integrated third-party apps
             2. Target attacks: app compromise, data stealing, inadvertent data exposure, and uncontrolled system alteration
+    6. **Learned-artifact confinement (memory / self-evolution)**
+        1. Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents [[arxiv'26/12](https://arxiv.org/abs/2612.07857)]
+            1. No attacker or poisoning: six generations of learning multiplied policy-denied releases 1.7-3.2x as learned procedures/memory notes carried across authorization contexts (ambient authority)
+            2. Defense: bind each learned artifact to the policy key (authenticated role, declared purpose, consent state) of its source episode; selector filters by label before ranking
 5. **Monitoring and auditing**
     1. GUARDIAN: Safeguarding LLM Multi-Agent Collaborations with Temporal Graph Modeling [[arxiv'25/05](https://arxiv.org/abs/2505.19234)]
         1. Detect error propagation in multi-agent system with graph modeling
