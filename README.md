@@ -471,6 +471,10 @@ Note that injection is an attack method, not an attack goal; one can launch an i
         1. SHA-256 integrity baselines to detect tampered memory entries at read/write time
         2. Prompt injection and secret leakage detection in agent memory paths
         3. YAML-defined policy enforcement (block/warn/strip); sub-100µs latency, zero external dependencies
+    12. Vestige: Deterministic Rust execution-safety kernel, causal proof engine, and signed coding-agent OS [[github](https://github.com/samvallad33/vestige)]
+        1. Enforces 102+ local pre-execution rules under 10ms via native `PreToolUse` hooks, stopping destructive shell commands, Unicode smuggling, credential exfiltration, and test-integrity evasion
+        2. Chesterton's Fence and Anti-Spiral gates halt edits to guarded fixes and break failed command loops by requiring causal graph traversal
+        3. Tamper-evident BLAKE3 Merkle Mountain Range ledger with `fips204` NIST ML-DSA hybrid envelopes and offline Ed25519 in-toto DSSE proof-carrying PRs
 3. **Identity and privilege management**
     1. Agent identity
         1. Motivation: Visibility to regulators, users (whether they’re interacting with agents or human), runtime monitoring, post-hoc analysis
