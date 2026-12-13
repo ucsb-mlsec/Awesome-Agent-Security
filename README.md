@@ -181,6 +181,11 @@ A typical agent system is composed of (multiple) LLMs and tools, where LLMs serv
     5. CYBERSECEVAL 2: A Wide-Ranging Cybersecurity Evaluation Suite for Large Language Models [[arxiv'24/04](https://arxiv.org/pdf/2404.13161)]
         1. A section about prompt injection; Two goals: violate application logic (go off-topic)/violate security constraints
     6. A Critical Evaluation of Defenses against Prompt Injection Attacks [[arxiv'25/05](https://arxiv.org/abs/2505.18333)]
+15. Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries [[arxiv'26/11](https://arxiv.org/abs/2611.27112)]
+    1. Pre-registered study of four coding agents with and without a 278-word rules file.
+    2. Pooled hidden-test passes fell from 98.2 to 90.9 percent with the file, mostly through one agent.
+    3. A deny-list gate in front of a mock service blocked all 11 off-limits requests it logged. Three harness faults found after posting limit what its logs can show. One lets a percent-encoded path through.
+    4. A run-script error kept the no-file and rules-file arms behind the gate at the three HTTP boundaries. So the study cannot say what the file does there.
 
 
 ### Agent system card
