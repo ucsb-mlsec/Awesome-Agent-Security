@@ -123,6 +123,7 @@ A typical agent system is composed of (multiple) LLMs and tools, where LLMs serv
 6. Agentic AI Needs a Systems Theory (IBM Research) [[arxiv'25/02](https://arxiv.org/pdf/2503.00237)]
 7. Practices for Governing Agentic AI Systems (OpenAI) [[openai paper'23'12](https://openai.com/index/practices-for-governing-agentic-ai-systems/)]
 8. Model Context Protocol (MCP): Landscape, Security Threats, and Future Research Directions [[arxiv'25/04](https://arxiv.org/abs/2503.23278)]
+9. Agent Postmortems: Structured public database of 181 sourced AI-agent failures (102 realized incidents and 79 demonstrated hazards) with ordered causal chains, OWASP/MITRE ATLAS mappings, and JSON exports [[github](https://github.com/swarmproof/agent-postmortems)]
 9. General indirect prompt injection
     1. INJECAGENT: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents [[ACL'24/08](https://arxiv.org/pdf/2403.02691)]
         1. Threats: Direct harm to users & exfiltration of private data
