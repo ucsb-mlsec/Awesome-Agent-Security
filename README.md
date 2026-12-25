@@ -573,6 +573,8 @@ Note that injection is an attack method, not an attack goal; one can launch an i
             1. IFC to enforce confidentiality and integrity at the same time
         4. RTBAS: Defending LLM Agents Against Prompt Injection and Privacy Leakage [[arxiv'25/02](https://arxiv.org/abs/2502.08966)]
             1. IFC combined with a model-based dependency screener to overcome label creep
+        5. Customshouse: provenance tracking for values submitted by browser agents [[github](https://github.com/kkschauhan/customshouse)]
+            1. Traces each value in an outgoing request to the user, the model, the site or text the agent read, and holds the ones the user did not ask for
     4. LLM-based control/data dependency analysis
         1. AgentArmor: Enforcing Program Analysis on Agent Runtime Trace to Defend Against Prompt Injection [[arxiv"25/08](https://www.arxiv.org/abs/2508.01249)]
     5. Policies
