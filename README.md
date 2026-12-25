@@ -621,8 +621,7 @@ Note that injection is an attack method, not an attack goal; one can launch an i
 
 1. MCP Safety Audit: LLMs with the Model Context Protocol Allow Major Security Exploits [[arxiv'25/04](https://arxiv.org/abs/2504.03767)]
 2. WalletPrint: Behavioral transaction risk scoring for AI agent wallets — scores proposed transactions against the wallet's own history before signing, flagging new recipients, size outliers, velocity spikes, and unfamiliar contract types with plain-English reason codes. [[github](https://github.com/Loai17/walletprint-sdk)]
-3. 
-3. NyxSynth MCP: Zero-dependency Python 3.12 runtime payment guardrails for AI agent wallets over MCP and HTTP 402, enforcing per-session spend limits, domain allowlists, crash-safe SQLite WAL reservations with three-state reconciliation, and a one-call kill switch. [[github](https://github.com/NyxSynth/nyxsynth-mcp)]
+. NyxSynth MCP: Zero-dependency Python 3.12 runtime payment guardrails for AI agent wallets over MCP and HTTP 402, enforcing per-session spend limits, domain allowlists, crash-safe SQLite WAL reservations with three-state reconciliation, and a one-call kill switch. [[github](https://github.com/NyxSynth/nyxsynth-mcp)]
 
 
 **Post-detection defenses**
